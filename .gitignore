@@ -1,0 +1,22 @@
+# ===== 编译产物（不提交）=====
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.su
+*.list
+*.out
+
+# ===== CubeIDE / Eclipse 本地配置 =====
+.settings/
+.metadata/
+*.launch
+
+# ===== 系统文件 =====
+Thumbs.db
+desktop.ini
+.DS_Store
